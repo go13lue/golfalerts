@@ -1,0 +1,2 @@
+# golfalerts
+Monitoring tee times
